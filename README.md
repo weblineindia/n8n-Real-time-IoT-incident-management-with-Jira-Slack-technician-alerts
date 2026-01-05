@@ -1,8 +1,6 @@
 
 # **Webhook from IoT Devices → Jira Maintenance Ticket → Slack Factory Alert**
 
-## **Title : Real-Time IoT Incident Management with Jira & Slack Technician Alerts** 
-
 ## **TL;DR Summary**
 
 This workflow automates predictive maintenance by receiving IoT machine-failure webhooks, creating Jira maintenance tickets, checking technician availability in Slack, and sending the alert to the correct Slack channel. If an active technician is available, the system notifies the designated technician channel; if not, it escalates automatically to your chosen emergency/escalation channel.
