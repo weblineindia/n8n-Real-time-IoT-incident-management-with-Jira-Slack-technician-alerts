@@ -54,7 +54,7 @@ This workflow is ideal for:
 
 You will need:
 
-* An n8n instance (Cloud or Self-hosted)
+* An [n8n account](https://n8n.partnerlinks.io/om1efg2qgvwi) (Cloud or Self-hosted)
 
 * Slack App with the scopes:
 
